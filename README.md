@@ -1,2 +1,0 @@
-# mbbohara
-personal web blog
